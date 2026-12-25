@@ -2,7 +2,7 @@ class Concierge < Formula
   desc "Claude Code accounts, their limits and a one-click switch in tmux"
   homepage "https://github.com/subfighter3/concierge"
   url "https://github.com/subfighter3/concierge/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "2536a762a44b8f263d518ba8ce8bac389f9ee69eb476c93ecd799fb6df241fdd"
   license "GPL-3.0-only"
 
   depends_on "tmux"
